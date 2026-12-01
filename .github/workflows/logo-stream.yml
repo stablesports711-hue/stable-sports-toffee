@@ -1,7 +1,10 @@
-name: Debug HLS Logo Overlay
+name: HLS Stream with Logo to Branch
 
 on:
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   overlay-hls:
@@ -9,6 +12,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
       - name: Install FFmpeg and curl
         run: |
@@ -16,32 +21,17 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg curl
 
-      - name: Download logo and test source playlist
+      - name: Download channel logo
         run: |
           set -e
           mkdir -p stream_out
           curl -fsSL "https://i.postimg.cc/Hngjgmvy/20250725-183347.png" -o stream_out/logo.png
-          echo "--- Testing source m3u8 ---"
-          curl -i -s -L --max-time 15 "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8" | head -n 25
+          ls -lh stream_out/logo.png
 
-      - name: Run FFmpeg HLS overlay (test 20s)
+      - name: Run FFmpeg HLS overlay
         run: |
           set -e
           ffmpeg -y -loglevel warning \
             -i "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8" \
             -i stream_out/logo.png \
             -filter_complex "[1:v]scale=120:-1[wm];[0:v][wm]overlay=W-w-20:20" \
-            -c:v libx264 -preset veryfast -b:v 1200k \
-            -c:a aac -b:a 128k \
-            -t 20 \
-            -f hls -hls_time 3 -hls_list_size 10 -hls_flags delete_segments \
-            stream_out/live.m3u8
-          ls -lh stream_out/
-
-      - name: Upload generated stream files
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: hls-test-output
-          path: stream_out/
-          if-no-files-found: warn
