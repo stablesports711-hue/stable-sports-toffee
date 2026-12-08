@@ -1,7 +1,7 @@
 import requests
 import os
 
-SOURCE_URL = "https://tamil-m3u-b58859.gitlab.io"
+SOURCE_URL = "cdn1.moviemasti.net/data/live.json"
 
 OUTPUT_FILE = "toffee.m3u"
 CUSTOM_FILE = "custom_channels.m3u"
