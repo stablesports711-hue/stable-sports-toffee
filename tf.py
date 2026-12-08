@@ -1,7 +1,7 @@
 import requests
 import os
 
-SOURCE_URL = "cdn1.moviemasti.net/data/live.json"
+SOURCE_URL = "https://f.acc-mail-sani.workers.dev/"
 
 OUTPUT_FILE = "toffee.m3u"
 CUSTOM_FILE = "custom_channels.m3u"
