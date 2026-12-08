@@ -1,44 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Al Gharafa vs Al Nassr - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_gharafa_vs_al_nassr_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Gharafa vs Al Nassr - Stream 2
-https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Villarreal vs Sabah (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_villarreal_vs_sabah_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Villarreal vs Sabah (UEFA Champions League) - Starts 23:15 BST
+#EXTINF:-1 tvg-name="Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_slovan_bratislava_vs_shakhtar_donetsk_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League) - Starts 23:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Viking vs Feyenoord (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_viking_vs_feyenoord_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Viking vs Feyenoord (UEFA Champions League) - Starts 23:15 BST
+#EXTINF:-1 tvg-name="Arsenal vs Real Madrid (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_real_madrid_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Arsenal vs Real Madrid (UEFA Champions League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Al Ahli vs Shabab Al Ahli (AFC Champions League Elite) - Starts 23:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_ahli_vs_shabab_al_ahli_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Ahli vs Shabab Al Ahli (AFC Champions League Elite) - Starts 23:45 BST
+#EXTINF:-1 tvg-name="Stuttgart vs Lille (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_stuttgart_vs_lille_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Stuttgart vs Lille (UEFA Champions League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Millwall vs Sheffield United (English Championship) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_millwall_vs_sheffield_united_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Millwall vs Sheffield United (English Championship) - Starts 01:15 BST
+#EXTINF:-1 tvg-name="Liverpool vs FC Porto (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_fc_porto_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Liverpool vs FC Porto (UEFA Champions League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Aston Villa vs Paris St Germain (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_paris_st_germain_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Aston Villa vs Paris St Germain (UEFA Champions League) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="Borussia Dortmund vs Inter Milan (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_borussia_dortmund_vs_inter_milan_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Borussia Dortmund vs Inter Milan (UEFA Champions League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Roma vs Sporting Lisbon (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_roma_vs_sporting_lisbon_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Roma vs Sporting Lisbon (UEFA Champions League) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="PSV Eindhoven vs Atletico Madrid (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_psv_eindhoven_vs_atletico_madrid_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", PSV Eindhoven vs Atletico Madrid (UEFA Champions League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Napoli vs Club Brugge (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_club_brugge_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Napoli vs Club Brugge (UEFA Champions League) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="LASK Linz vs Fenerbahçe (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lask_linz_vs_fenerbah_e_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", LASK Linz vs Fenerbahçe (UEFA Champions League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Manchester United vs RB Leipzig (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_united_vs_rb_leipzig_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Manchester United vs RB Leipzig (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Bayern Munich vs Slavia Prague (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_bayern_munich_vs_slavia_prague_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Bayern Munich vs Slavia Prague (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="AEK Athens vs Galatasaray (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aek_athens_vs_galatasaray_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", AEK Athens vs Galatasaray (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Barcelona vs Manchester City (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_barcelona_vs_manchester_city_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Barcelona vs Manchester City (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Dubai Capitals vs Sharjah Warriors" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_dubai_capitals_vs_sharjah_warriors_live.png" group-title="CRICKET||🔴LIVE NOW", Dubai Capitals vs Sharjah Warriors
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
-#EXTINF:-1 tvg-name="West Indies Women vs Pakistan Women (Women's T20) - Starts 04:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_west_indies_women_vs_pakistan_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", West Indies Women vs Pakistan Women (Women's T20) - Starts 04:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="West Indies Women vs Pakistan Women" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_west_indies_women_vs_pakistan_women_live.png" group-title="CRICKET||🔴LIVE NOW", West Indies Women vs Pakistan Women
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports4.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
@@ -48,16 +31,10 @@ https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/m
 #EXTINF:-1 tvg-name="Sharjah Warriors vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sharjah_warriors_vs_abu_dhabi_knight_riders_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Sharjah Warriors vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-id="NmMQORUZdOM" tvg-name="Triple R Esports" tvg-logo="https://i.ytimg.com/vi_webp/NmMQORUZdOM/maxresdefault.webp" group-title="Sanify X eSports X Cloudstream" x-status="LIVE",[🔴LIVE] Group Stage Day 3 || Triple R Asian League 7M Edition II Garena Free Fire
-https://www.youtube.com/watch?v=NmMQORUZdOM
-#EXTINF:-1 tvg-id="veGiIROkHvU" tvg-name="JB FREAK 22" tvg-logo="https://i.ytimg.com/vi_webp/veGiIROkHvU/maxresdefault.webp" group-title="Sanify X eSports X Cloudstream" x-status="LIVE",CRICKET AUCTION + Triple R Asian League 7M Edition II Garena Free Fire 🔴LIVE
-https://www.youtube.com/watch?v=veGiIROkHvU
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 09:20:33 PM 08-12-2026
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="Live Sports",Bayern Munich vs SK Slavia Praha - UEFA Youth League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796793233~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a5a7510ec9c1fd1bf3f21556ab2afd228839fdd92732bc6a5859748e573411bb
+# last_update: 05:50:31 AM 09-12-2026
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/star-jalsha-hd-in.png" group-title="INDIAN BANGLA",Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m-ErSMpMzKe9hSvK2-i-y3z7-1SA3Q5r_irXehULBv9R0=s900-c-k-c0x00ffffff-no-rj" group-title="INDIAN BANGLA",Jalsha movies HD
