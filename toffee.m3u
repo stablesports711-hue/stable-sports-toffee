@@ -1,48 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_slovan_bratislava_vs_shakhtar_donetsk_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League) - Starts 23:15 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Rayo Vallecano vs Athletic Bilbao (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_rayo_vallecano_vs_athletic_bilbao_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Rayo Vallecano vs Athletic Bilbao (La Liga) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Arsenal vs Real Madrid (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_real_madrid_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Arsenal vs Real Madrid (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Stuttgart vs Lille (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_stuttgart_vs_lille_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Stuttgart vs Lille (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Liverpool vs FC Porto (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_fc_porto_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Liverpool vs FC Porto (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Borussia Dortmund vs Inter Milan (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_borussia_dortmund_vs_inter_milan_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Borussia Dortmund vs Inter Milan (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="PSV Eindhoven vs Atletico Madrid (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_psv_eindhoven_vs_atletico_madrid_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", PSV Eindhoven vs Atletico Madrid (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="LASK Linz vs Fenerbahçe (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lask_linz_vs_fenerbah_e_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", LASK Linz vs Fenerbahçe (UEFA Champions League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_live.png" group-title="CRICKET||🔴LIVE NOW", South Africa Women vs India Women
-https://sxcce.dpdns.org/live/1084880.m3u8
-#EXTINF:-1 tvg-name="Sharjah Warriors vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sharjah_warriors_vs_abu_dhabi_knight_riders_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Sharjah Warriors vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
 #EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
 #EXTINF:-1 tvg-name="South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Dubai Capitals vs Gulf Giants (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_dubai_capitals_vs_gulf_giants_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Dubai Capitals vs Gulf Giants (International League T20) - Starts 20:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="South Africa vs Bangladesh (Twenty20 International) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_bangladesh_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs Bangladesh (Twenty20 International) - Starts 21:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:50:30 PM 09-12-2026
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg" group-title="Live Sports",Odisha FC vs FC Goa - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796863422~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e42fab649e3ba54e41b7a3d0a6342941189e7ae1d2c42406218a9968edd0c05d
+# last_update: 07:20:31 AM 10-12-2026
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/star-jalsha-hd-in.png" group-title="INDIAN BANGLA",Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m-ErSMpMzKe9hSvK2-i-y3z7-1SA3Q5r_irXehULBv9R0=s900-c-k-c0x00ffffff-no-rj" group-title="INDIAN BANGLA",Jalsha movies HD
