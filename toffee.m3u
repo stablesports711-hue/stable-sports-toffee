@@ -1,20 +1,99 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST
+#EXTINF:-1 tvg-name="Ipswich Town vs Newcastle United (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_newcastle_united_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Ipswich Town vs Newcastle United (Premier League) - Starts 20:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Fulham vs Brentford (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fulham_vs_brentford_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Fulham vs Brentford (Premier League) - Starts 20:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Liverpool vs Leeds United (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_leeds_united_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Liverpool vs Leeds United (Premier League) - Starts 20:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Manchester City vs Chelsea (Premier League) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_chelsea_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Manchester City vs Chelsea (Premier League) - Starts 23:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Lazio vs Roma (Serie A) - Starts 17:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lazio vs Roma (Serie A) - Starts 17:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Brighton vs Everton (Premier League) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_brighton_vs_everton_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Brighton vs Everton (Premier League) - Starts 19:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Arsenal vs Bournemouth (Premier League) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_bournemouth_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Arsenal vs Bournemouth (Premier League) - Starts 19:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Dubai Capitals vs Gulf Giants" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_dubai_capitals_vs_gulf_giants_live.png" group-title="CRICKET||🔴LIVE NOW", Dubai Capitals vs Gulf Giants
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa vs Bangladesh" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_bangladesh_live.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs Bangladesh
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportscricket.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
 #EXTINF:-1 tvg-name="South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Dubai Capitals vs Gulf Giants (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_dubai_capitals_vs_gulf_giants_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Dubai Capitals vs Gulf Giants (International League T20) - Starts 20:00 BST
+#EXTINF:-1 tvg-name="Sharjah Warriors vs MI Emirates (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sharjah_warriors_vs_mi_emirates_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Sharjah Warriors vs MI Emirates (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="South Africa vs Bangladesh (Twenty20 International) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_bangladesh_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs Bangladesh (Twenty20 International) - Starts 21:30 BST
+#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (Women's T20) - Starts 05:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (Women's T20) - Starts 05:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Melbourne Renegades vs Perth Scorchers (Big Bash League) - Starts 14:40 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_renegades_vs_perth_scorchers_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Melbourne Renegades vs Perth Scorchers (Big Bash League) - Starts 14:40 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="South Africa vs Bangladesh (Twenty20 International) - Starts 18:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_bangladesh_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs Bangladesh (Twenty20 International) - Starts 18:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Abu Dhabi Knight Riders vs Desert Vipers (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_abu_dhabi_knight_riders_vs_desert_vipers_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Abu Dhabi Knight Riders vs Desert Vipers (International League T20) - Starts 20:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="India vs Sri Lanka (One Day International) - Starts 14:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", India vs Sri Lanka (One Day International) - Starts 14:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="South Africa vs Bangladesh (Twenty20 International) - Starts 18:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_bangladesh_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs Bangladesh (Twenty20 International) - Starts 18:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Desert Vipers vs Gulf Giants (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_desert_vipers_vs_gulf_giants_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Desert Vipers vs Gulf Giants (International League T20) - Starts 20:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Abu Dhabi Knight Riders vs Dubai Capitals (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_abu_dhabi_knight_riders_vs_dubai_capitals_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Abu Dhabi Knight Riders vs Dubai Capitals (International League T20) - Starts 20:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Brisbane Heat vs Sydney Sixers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_brisbane_heat_vs_sydney_sixers_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Brisbane Heat vs Sydney Sixers (Big Bash League) - Starts 13:45 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="South Africa Women vs India Women (One Day International) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (One Day International) - Starts 13:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="India vs Sri Lanka (One Day International) - Starts 14:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", India vs Sri Lanka (One Day International) - Starts 14:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-id="0ermsTlJH94" tvg-name="Free Fire Esports Brasil #FREEFIRE" tvg-logo="https://i.ytimg.com/vi_webp/0ermsTlJH94/maxresdefault.webp" group-title="Sanify X eSports X Cloudstream" x-status="LIVE",🔴 FREE FIRE AO VIVO: FASE DE GRUPOS | RODADA 3 - 4x4 CLASH MASTERS BRASIL 2026
+https://www.youtube.com/watch?v=0ermsTlJH94
+#EXTINF:-1 tvg-id="nwXQ0IikZQM" tvg-name="Triple R Esports" tvg-logo="https://i.ytimg.com/vi_webp/nwXQ0IikZQM/maxresdefault.webp" group-title="Sanify X eSports X Cloudstream" x-status="LIVE",[🔴LIVE] Group Stage Day 5 || Triple R Asian League 7M Edition II Garena Free Fire
+https://www.youtube.com/watch?v=nwXQ0IikZQM
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 07:20:31 AM 10-12-2026
+# last_update: 10:20:29 PM 10-12-2026
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179556368000042_UECL26_MD5_FC_Kairat_Almaty_vs_Universitatea_Craiova_live_landscape_thumb.jpg" group-title="Live Sports",FC Kairat Almaty vs Universitatea Craiova - MD 5 - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796969629~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=85f0cdc5ff6d5fe9dec2d2d7219328ccab2902d292546fc17242fe5567a6049d
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/star-jalsha-hd-in.png" group-title="INDIAN BANGLA",Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m-ErSMpMzKe9hSvK2-i-y3z7-1SA3Q5r_irXehULBv9R0=s900-c-k-c0x00ffffff-no-rj" group-title="INDIAN BANGLA",Jalsha movies HD
