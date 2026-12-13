@@ -1,7 +1,7 @@
 import requests
 import os
 
-SOURCE_URL = "https://f.acc-mail-sani.workers.dev/"
+SOURCE_URL = "https://pvp-pl-2.pages.dev"
 
 OUTPUT_FILE = "toffee.m3u"
 CUSTOM_FILE = "custom_channels.m3u"
