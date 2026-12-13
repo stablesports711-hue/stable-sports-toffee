@@ -1,68 +1,68 @@
-import urllib.request
-import re
+from concurrent.futures import ThreadPoolExecutor, as_completed
+import os
+import requests
 
-# সোর্স প্লেলিস্টের লিংক
-SOURCE_URL = "https://raw.githubusercontent.com/sm-monirulislam/Toffee-Auto-Update/refs/heads/main/toffee_playlist.m3u"
-OUTPUT_FILE = "saff_live_1.m3u"
-NEW_GROUP = 'group-title="LIVE SPORTS"'
+USER_AGENT = "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+BASE_URL = "http://cdn.pishow.tv/live/{}/master.m3u8"
+START_ID = 1
+END_ID = 5000
+MAX_WORKERS = 25
+TIMEOUT = 6
+OUTPUT_FILE = "playlist.m3u"
 
-def extract_channel():
-    print("Downloading source playlist...")
-    req = urllib.request.Request(
-        SOURCE_URL,
-        headers={'User-Agent': 'Mozilla/5.0'}
-    )
-    
+HEADERS = {
+    "User-Agent": USER_AGENT,
+    "Referer": "http://cdn.pishow.tv/",
+}
+
+
+def check_channel(ch_id: int):
+    url = BASE_URL.format(ch_id)
     try:
-        with urllib.request.urlopen(req) as response:
-            content = response.read().decode('utf-8')
-    except Exception as e:
-        print(f"Error downloading playlist: {e}")
-        return
+        resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+        if resp.status_code == 200 and "#EXTM3U" in resp.text:
+            has_stream = any(
+                line.strip() and not line.strip().startswith("#")
+                for line in resp.text.splitlines()
+            )
+            if has_stream:
+                return ch_id, url, True
+    except requests.RequestException:
+        pass
+    return ch_id, url, False
 
-    lines = content.splitlines()
-    filtered_lines = ["#EXTM3U"]
-    
-    found = False
-    i = 0
-    while i < len(lines):
-        line = lines[i].strip()
-        
-        # 'SAFF Live 1' চ্যানেল খুঁজে বের করা
-        if line.startswith("#EXTINF") and "saff live 1" in line.lower():
-            # যদি আগে থেকেই group-title থাকে, তবে তা পরিবর্তন করবে; না থাকলে নতুন যুক্ত করবে
-            if 'group-title="' in line:
-                line = re.sub(r'group-title="[^"]*"', NEW_GROUP, line)
-            else:
-                # #EXTINF:-1 এর পর group-title বসানো
-                line = line.replace("#EXTINF:-1", f"#EXTINF:-1 {NEW_GROUP}")
-            
-            filtered_lines.append(line)
-            
-            # ট্যাগের পরবর্তী সব প্রয়োজনীয় লাইন (যেমন #EXTVLCOPT বা ডাইরেক্ট স্ট্রিম URL) সংগ্রহ করা
-            i += 1
-            while i < len(lines):
-                next_line = lines[i].strip()
-                if not next_line:
-                    i += 1
-                    continue
-                
-                filtered_lines.append(next_line)
-                # যদি এটি স্ট্রিম ইউআরএল হয় (যা # দিয়ে শুরু হয় না), তবে এটি যুক্ত করে লুপ শেষ হবে
-                if not next_line.startswith("#"):
-                    break
-                i += 1
-                
-            found = True
-            break
-        i += 1
 
-    if found:
-        with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-            f.write("\n".join(filtered_lines) + "\n")
-        print(f"Successfully extracted 'SAFF Live 1' with group-title 'LIVE SPORTS' to {OUTPUT_FILE}")
-    else:
-        print("Channel 'SAFF Live 1' not found in the source playlist.")
+def main():
+    working_channels = []
+
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+        futures = {
+            executor.submit(check_channel, ch_id): ch_id
+            for ch_id in range(START_ID, END_ID + 1)
+        }
+
+        for future in as_completed(futures):
+            ch_id, url, is_ok = future.result()
+            if is_ok:
+                print(f"[ACTIVE] Channel {ch_id}")
+                working_channels.append((ch_id, url))
+
+    # চ্যানেল নম্বর অনুযায়ী সাজানো
+    working_channels.sort(key=lambda item: item[0])
+
+    out_dir = os.path.dirname(OUTPUT_FILE)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        f.write("#EXTM3U\n")
+        for ch_id, url in working_channels:
+            f.write(f"#EXTINF:-1 tvg-id=\"{ch_id}\",Channel {ch_id}\n")
+            f.write(f"#EXTVLCOPT:http-user-agent={USER_AGENT}\n")
+            f.write(f"{url}\n")
+
+    print(f"\nসম্পন্ন! মোট {len(working_channels)}টি সচল চ্যানেল '{OUTPUT_FILE}' ফাইলে সেভ হয়েছে।")
+
 
 if __name__ == "__main__":
-    extract_channel()
+    main()
