@@ -14,3 +14,7 @@ http://cdn.pishow.tv/live/1209/master.m3u8
 #EXTINF:-1 tvg-id="1110" group-title="MOVIES" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies_Select_HD.png",Star Movies Select HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/1173/master.m3u8
+
+#EXTINF:-1 tvg-id="9487096" tvg-name="Zee Cinema HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm2ABKv0V16Ix7qkXedvI27aLdBISRTDB3GhwMUR2s2_yjDeTHmWv8dt31&s=10" group-title="MOVIES",Zee Cinema HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1577/master.m3u8
